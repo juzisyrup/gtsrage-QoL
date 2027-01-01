@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+
+[[mods]]
+modId="gtsrage"
+version="2.0.0"
+displayName="GTS Rage System"
+authors="AI_MC"
+description='''GTS Rage System 2.0.0: dynamic rage-based melee weights, damage/range/knockback overrides, plus the carried-over GTS 4.3.0 gameplay tweaks (weights, windup config, segments, pinDown, targeting).'''
+
+[[dependencies.gtsrage]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gtsrage]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gtsrage]]
+    modId="gts"
+    mandatory=true
+    versionRange="[4.3.0,)"
+    ordering="AFTER"
+    side="BOTH"

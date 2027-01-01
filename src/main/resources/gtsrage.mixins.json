@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.aimc.gtsrage.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "GiantessCoreMixin",
+    "AttackRunnerMixin",
+    "AttackContextMixin",
+    "HitMixin",
+    "ShockwaveMixin",
+    "AttackAreaMixin",
+    "GiantessAttackMixin",
+    "AnimatedAttackMixin",
+    "TrippingAttackMixin",
+    "SpotGoalMixin",
+    "GiantessEntityMixin",
+    "GiantessSizeMixin",
+    "AnimatedAttackAccessor",
+    "TrippingAttackAccessor",
+    "MobAccessor",
+    "TargetGoalAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

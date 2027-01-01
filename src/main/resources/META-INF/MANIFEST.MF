@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+MixinConfigs: gtsrage.mixins.json
+Specification-Title: gtsrage
+Specification-Vendor: AI_MC
+Specification-Version: 1
+Implementation-Title: gtsrage
+Implementation-Version: 2.0.0
+Implementation-Vendor: AI_MC

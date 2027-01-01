@@ -1,0 +1,19 @@
+# 构建产物
+build/
+out/
+*.jar
+!gtsrage-2.0.0-forge-1.20.1.jar
+
+# IDE / 编辑器
+.idea/
+*.iml
+.vscode/
+.eclipse/
+.classpath
+.project
+.settings/
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
