@@ -51,12 +51,14 @@ Giantess Toki and More（GTS）的附属模组：为近战招式加入 **怒气�
   - 前摇倍率 `AttackArea.bigness(S)` 不再在 S≥16 后封顶，继续增长；
   - 水平击退按完整体型 `S` 计算（不再 `min(S, 16)`）。
   设为 `false` 恢复 GTS 4.3.0 原版。
+- **`[tweaks] heavyStepStickChance`**：流萤重踏（`heavy_step`）把合格目标黏到脚底的概率，范围 `0.0 ~ 1.0`，默认 `1.0`（GTS 原版必定黏住）；对所有合格目标（玩家与生物）统一生效。判定每次出招掷一次；失败时只照常造成伤害、不黏人，动作与时长不变。
 - **多段压制**：带多段伤害的压制招式每一段命中都会重新施加 / 刷新压制（流萤 `stomp_barrage`、托基 `stomp_squeeze`、糖果兔 `stepping`、驯服流萤 `stepping`）。
 - **流萤**：
   - `stomp_barrage` 分段伤害 `3 / 3 / 3 / 1.5 / 1.5 / 1.5 / 1.5`（野生与驯服）；
   - 驯服 `stepping` 增加压制；
   - 驯服 `dive_slash` 伤害 4.0 → 6.0（野生保持 4.0）；
-  - `tripping` 落地伤害 3.0 → 6.0，最长坐压 400 → 100 tick。
+  - `tripping` 落地伤害 3.0 → 6.0，最长坐压 400 → 100 tick；
+  - `heavy_step`（重踏）后续 3 段研磨伤害 0.25 → 1.5（合计 4.0 + 1.5 × 3 = 8.5，段数与时点不变）。
 - **托基**：`sweep_kick` 不再要求“附近超过 3 个目标”（低处即可），圆柱判定改为 `cylinder(2.5, 2.4)` + `margin(0.6)` + 伤害 4.0；`sitting` 不再附带击倒。
 - **糖果兔**：`shockwave` 不再附带压制 / 击倒（冲击波 crawl 60 → 0）。
 - **索敌**：
@@ -143,6 +145,7 @@ Giantess Toki and More（GTS）的附属模组：为近战招式加入 **怒气�
 
 [tweaks]
     uncapSize16 = true
+    heavyStepStickChance = 1.0
 ```
 
 ### 列表项格式

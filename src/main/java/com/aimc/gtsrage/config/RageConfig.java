@@ -54,6 +54,7 @@ public final class RageConfig {
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> BASE_DAMAGES;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> WINDUP_VALUES;
     public static final ForgeConfigSpec.BooleanValue UNCAP_SIZE16;
+    public static final ForgeConfigSpec.DoubleValue HEAVY_STEP_STICK_CHANCE;
 
     private static volatile List<? extends String> cachedSource = null;
     private static volatile Map<String, Double> cachedDamages = Collections.emptyMap();
@@ -331,7 +332,7 @@ public final class RageConfig {
             "firefly:head_slash=3.5",
             "firefly:rising_slash=4.0",
             "firefly:tripping=6.0",
-            "firefly:heavy_step=4.75",    // 4.0 + 3 x 0.25
+            "firefly:heavy_step=8.5",     // 4.0 + 3 x 1.5
             "firefly:swim_stab=4.5",
             "firefly:swim_slash=3.5",
             "firefly:vore=0.0",
@@ -352,7 +353,7 @@ public final class RageConfig {
             "tamed_firefly:dive_slash=6.0", // tamed-only 6.0 tweak
             "tamed_firefly:head_slash=3.5",
             "tamed_firefly:rising_slash=4.0",
-            "tamed_firefly:heavy_step=4.75",
+            "tamed_firefly:heavy_step=8.5",
             "tamed_firefly:swim_stab=4.5",
             "tamed_firefly:swim_slash=3.5",
             "tamed_firefly:vore=0.0",
@@ -519,6 +520,8 @@ public final class RageConfig {
         b.push("tweaks");
         UNCAP_SIZE16 = b.comment("If true, removes the S=16 cap from both windup and horizontal knockback: AttackArea.bigness() is no longer clamped to 1 (windup keeps growing past S=16) and Hit knockback scales with the full S instead of min(S, 16). Set false to restore GTS 4.3.0 behavior.")
                 .define("uncapSize16", true);
+        HEAVY_STEP_STICK_CHANCE = b.comment("Chance (0.0 - 1.0) that FireFly's Heavy Step sticks a victim to her sole. Applies to all valid targets uniformly. 1.0 = always (GTS default), 0.0 = never stick.")
+                .defineInRange("heavyStepStickChance", 1.0, 0.0, 1.0);
         b.pop();
 
         SPEC = b.build();

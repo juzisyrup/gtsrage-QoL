@@ -19,7 +19,8 @@
     "AnimatedAttackAccessor",
     "TrippingAttackAccessor",
     "MobAccessor",
-    "TargetGoalAccessor"
+    "TargetGoalAccessor",
+    "HeavyStepMixin"
   ],
   "injectors": {
     "defaultRequire": 1
